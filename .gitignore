@@ -1,0 +1,10 @@
+*.gguf
+*.bin
+corpus/*/chunks.jsonl
+corpus/*/faiss.idx
+corpus/*/bm25.pkl
+*.jsonl
+*.log
+.DS_Store
+__pycache__/
+*.pyc
